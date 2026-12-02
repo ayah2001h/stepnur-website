@@ -1,0 +1,1109 @@
+{
+  "meta": {
+    "siteName": "STEPNUR",
+    "title": "STEPNUR — Clarity. Structure. Progress.",
+    "titleTemplate": "%s | STEPNUR",
+    "description": "Management consulting, project management, and enterprise solutions. STEPNUR helps you turn complexity into clarity and plans into progress.",
+    "pages": {
+      "solutions": "Solutions",
+      "methodology": "Our 7D Methodology",
+      "resources": "Resources & Guides",
+      "book": "Book a Diagnostic Session",
+      "privacy": "Privacy Notice",
+      "notFound": "Page not found",
+      "guideNotFound": "Guide not found",
+      "admin": "Monitoring"
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "tagline": "CLARITY. STRUCTURE. PROGRESS.",
+    "brandHome": "STEPNUR home"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "solutions": "Solutions",
+    "methodology": "Methodology",
+    "resources": "Resources & guides",
+    "book": "Book a diagnostic",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageLabel": "Language",
+    "switchTo": "العربية",
+    "switchToLabel": "Switch to Arabic"
+  },
+  "footer": {
+    "tagline": "Better businesses.\nBetter ways of working.",
+    "place": "Rooted in Lebanon. Looking forward.",
+    "explore": "EXPLORE",
+    "ourSolutions": "Our solutions",
+    "theMethodology": "The 7D methodology",
+    "resources": "Resources & guides",
+    "nextStep": "TAKE THE NEXT STEP",
+    "nextText": "Every meaningful change\nstarts with a conversation.",
+    "nextLink": "Let’s understand your business",
+    "copyright": "© {year} STEPNUR. All rights reserved.",
+    "motto": "Clarity in direction. Confidence in execution.",
+    "privacy": "Privacy notice"
+  },
+  "cta": {
+    "eyebrow": "YOUR NEXT STEP",
+    "title": "Let’s make your next chapter\n*a well-managed one.*",
+    "text": "Start with a conversation about where you are,{d} what’s getting in the way, and what comes next.",
+    "button": "Book a diagnostic session"
+  },
+  "sculpture": {
+    "aria": "Abstract architectural sculpture symbolizing clarity, structure, and progress",
+    "caption": "THE ARCHITECTURE OF PROGRESS",
+    "range": "01 — 07",
+    "builtWith": "BUILT WITH INTENTION",
+    "words": [
+      "CLARITY",
+      "STRUCTURE",
+      "PROGRESS"
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "BETTER BUSINESS STARTS HERE",
+      "title": "Bring clarity.\nBuild structure.\nMove *forward.*",
+      "text": "We help businesses turn complexity into clarity, build effective systems, and move from plans to meaningful progress.",
+      "primary": "Explore our solutions",
+      "secondary": "The STEPNUR approach",
+      "footnote": [
+        "MANAGEMENT CONSULTING",
+        "PROJECT MANAGEMENT",
+        "ENTERPRISE SOLUTIONS"
+      ]
+    },
+    "belief": {
+      "label": "A CLEARER WAY TO WORK",
+      "text": "Ambition gives your business direction.{m} *Structure helps it get there.*",
+      "aria": "Discover how STEPNUR helps"
+    },
+    "challenges": {
+      "eyebrow": "DOES ANY OF THIS FEEL FAMILIAR?",
+      "title": "The challenges behind\n*running a business.*",
+      "text": "Starting, managing, and growing a business can pull you in different directions. The challenge is knowing what needs attention first—and how to move it forward.",
+      "nextTitle": "Clarity starts with the right diagnosis.",
+      "nextText": "We help you identify the causes, set priorities, and turn the next steps into a practical plan.",
+      "link": "Find your starting point"
+    },
+    "stages": {
+      "eyebrow": "WHERE YOU ARE. WHERE YOU WANT TO BE.",
+      "title": "Every business has\na *next chapter.*",
+      "text": "Whether you’re starting, finding your balance, or preparing to grow, we help you take the right next step.",
+      "tags": [
+        "LAUNCH",
+        "STABILIZE",
+        "DEVELOP & GROW"
+      ],
+      "link": "Find your way forward"
+    },
+    "how": {
+      "eyebrow": "HOW WE HELP",
+      "title": "Good advice.\nPractical systems.\n*Real implementation.*",
+      "text": "We connect the thinking with the doing, so better management becomes part of the way your business works.",
+      "link": "Discover our solutions"
+    },
+    "method": {
+      "eyebrow": "THE STEPNUR 7D METHODOLOGY",
+      "title": "A clear process.\n*A purposeful journey.*",
+      "text": "Meaningful change needs more than a good recommendation. Our seven-stage approach connects understanding, design, implementation, and continuous improvement.",
+      "link": "Explore the 7D methodology",
+      "orbitSmall": "FROM UNDERSTANDING TO ACTION",
+      "center": "7D",
+      "centerSmall": "PROGRESS, BY DESIGN."
+    },
+    "resources": {
+      "eyebrow": "IDEAS YOU CAN PUT TO WORK",
+      "title": "A little clarity.\n*A better next step.*",
+      "all": "All resources & guides"
+    }
+  },
+  "solutionsPage": {
+    "intro": {
+      "label": "OUR SOLUTIONS",
+      "title": "A stronger business.\n*From the inside out.*",
+      "text": "Better management connects direction, people, processes, and delivery. We help you put those connections to work.",
+      "link": "Find the right starting point"
+    },
+    "discuss": "Discuss your priorities",
+    "includesLabel": "WHAT WE CAN HELP YOU WITH",
+    "outcomeLabel": "THE OUTCOME",
+    "selector": {
+      "eyebrow": "BUILT AROUND YOUR REALITY",
+      "title": "Where are you\n*in your journey?*",
+      "text": "Your situation shapes the work. Explore a possible starting point for your business.",
+      "tabsLabel": "Business stage",
+      "startLabel": "YOUR STARTING POINT",
+      "link": "Let’s map your next step"
+    },
+    "faq": {
+      "eyebrow": "A FEW USEFUL ANSWERS",
+      "title": "Before we\n*begin.*",
+      "items": [
+        {
+          "q": "Where do we start?",
+          "a": "We start by understanding your business, priorities, and immediate challenges. The diagnostic conversation helps us identify whether a deeper assessment, a focused project, or a broader implementation engagement makes sense."
+        },
+        {
+          "q": "Do you help with implementation?",
+          "a": "Yes. Implementation support is part of our approach. Depending on the agreed scope, we help develop tools, coordinate rollout, clarify responsibilities, and support adoption."
+        },
+        {
+          "q": "Can the engagement focus on one issue?",
+          "a": "Yes. The scope can focus on a specific process, project, or organizational challenge. We agree on boundaries, deliverables, responsibilities, and measures before the work begins."
+        },
+        {
+          "q": "How is the scope and cost determined?",
+          "a": "The scope and proposal depend on the situation, required deliverables, implementation effort, and timeline. The diagnostic session is the starting point for defining the work; it is not a fixed-price service quote."
+        }
+      ]
+    }
+  },
+  "methodPage": {
+    "intro": {
+      "label": "THE STEPNUR 7D METHODOLOGY",
+      "title": "Clarity at every stage.\n*Progress with purpose.*",
+      "text": "A structured journey from understanding your business to making improvements work in practice. Seven connected stages. One clear direction."
+    },
+    "topline": {
+      "left": "THE 7D JOURNEY",
+      "right": "HOVER OR TAP A STAGE TO EXPLORE"
+    },
+    "journey": {
+      "groupLabel": "The seven stages of the STEPNUR methodology",
+      "artAlt": "Seven sculptural forms rising from broken fragments on the left to a golden bloom on the right, representing the seven stages of the STEPNUR methodology.",
+      "stageAria": "Stage {n}: {name}",
+      "stageOf": "STAGE {n} / 07",
+      "outputLabel": "WHAT YOU WALK AWAY WITH",
+      "prev": "Previous stage",
+      "next": "Next stage",
+      "emptyLabel": "THE 7D JOURNEY",
+      "emptyTitle": "From broken parts to a working whole.",
+      "emptyText": "Move your cursor over any stage, or tap one on a touch screen, to see what happens there and what you walk away with."
+    },
+    "principles": {
+      "eyebrow": "STRUCTURED, NEVER RIGID",
+      "title": "A method that adapts\n*to your business.*",
+      "items": [
+        {
+          "title": "Grounded in your reality",
+          "text": "We begin with evidence, your context, and the people doing the work."
+        },
+        {
+          "title": "Connected to implementation",
+          "text": "The recommendations lead to practical tools, ownership, and action."
+        },
+        {
+          "title": "Designed to keep improving",
+          "text": "Measurement and learning help the business sustain its progress."
+        }
+      ]
+    }
+  },
+  "resourcesPage": {
+    "intro": {
+      "label": "RESOURCES & GUIDES",
+      "title": "Good thinking.\n*Put into practice.*",
+      "text": "Practical guides and useful starting points to help you understand your business, ask better questions, and take clearer action."
+    },
+    "filterLabel": "Resource categories",
+    "searchPlaceholder": "Find a guide…",
+    "searchLabel": "Search resources",
+    "clearSearch": "Clear search",
+    "count": {
+      "zero": "{n} practical guides",
+      "one": "{n} practical guide",
+      "two": "{n} practical guides",
+      "few": "{n} practical guides",
+      "many": "{n} practical guides",
+      "other": "{n} practical guides"
+    },
+    "tagline": "READ. REFLECT. PUT IT TO WORK.",
+    "empty": {
+      "title": "No guides found.",
+      "text": "Try a different keyword or browse all resources.",
+      "button": "Show all guides"
+    },
+    "note": {
+      "title": "The guide is a starting point. Your business is the context.",
+      "text": "Use these resources to begin the conversation. A diagnostic session helps connect the ideas to your own priorities.",
+      "link": "Let’s talk"
+    },
+    "card": {
+      "minutes": "{n} min read",
+      "read": "Read the guide",
+      "visualLabel": "STEPNUR / FIELD NOTES"
+    }
+  },
+  "guidePage": {
+    "back": "All resources & guides",
+    "minRead": "{n} MIN READ",
+    "byline": "A STEPNUR practical guide",
+    "inThis": "IN THIS GUIDE",
+    "nextTitle": "Your next step",
+    "nextText": "Choose one action from this guide, give it an owner, and agree when you’ll review the result.",
+    "download": {
+      "title": "Make it practical.",
+      "text": "Take the checklist into your next planning session.",
+      "button": "Download worksheet",
+      "ready": "Your text worksheet is ready.",
+      "idle": "Editable text worksheet · No sign-up"
+    },
+    "worksheet": {
+      "title": "Practical worksheet",
+      "business": "Business",
+      "reviewDate": "Review date",
+      "owner": "Owner",
+      "itemOwner": "Owner",
+      "due": "Due",
+      "notes": "Notes",
+      "priorities": "Priority actions",
+      "disclaimer": "This worksheet is a general planning tool. Adapt it to your business context.",
+      "fileName": "STEPNUR-{slug}-worksheet.txt"
+    }
+  },
+  "booking": {
+    "intro": {
+      "eyebrow": "LET’S START WITH CLARITY",
+      "title": "A conversation.\nA clearer\n*way forward.*",
+      "text": "Tell us a little about your business. We’ll use the first conversation to understand your priorities and explore the right next step.",
+      "details": [
+        "One-hour introductory conversation",
+        "Online or in person session · Beirut time",
+        "Focused on your business priorities"
+      ],
+      "exploreLabel": "WHAT WE’LL EXPLORE",
+      "explore": "Where your business stands.\nWhat’s getting in the way.\nWhat a useful next step looks like."
+    },
+    "steps": [
+      "Your business",
+      "Your priorities",
+      "Your details"
+    ],
+    "stepOf": "STEP {n} / 03",
+    "stepAria": "Step {n} of 3",
+    "titles": [
+      "Let’s meet your business.",
+      "What’s on your mind?",
+      "How can we reach you?"
+    ],
+    "subtitles": [
+      "A little context helps us make the conversation useful.",
+      "Share your challenge and choose a time that suits you.",
+      "We’ll use these details to confirm your diagnostic session."
+    ],
+    "stage": {
+      "legend": "Where is your business today?",
+      "options": {
+        "launch": {
+          "label": "Launching a business",
+          "hint": "Building the foundations for something new"
+        },
+        "stabilize": {
+          "label": "Stabilizing a business",
+          "hint": "Resolving recurring issues and restoring control"
+        },
+        "develop": {
+          "label": "Developing or expanding",
+          "hint": "Preparing for a stronger next stage"
+        }
+      }
+    },
+    "focus": {
+      "legend": "Where would you like more clarity?",
+      "options": {
+        "strategy": "Strategy & direction",
+        "structure": "Structure & systems",
+        "projects": "Projects & implementation",
+        "unsure": "I’m not sure yet"
+      }
+    },
+    "message": {
+      "label": "What is the main challenge you want to explore?",
+      "placeholder": "For example: Our team is growing, but responsibilities and workflows are becoming unclear…"
+    },
+    "schedule": {
+      "legend": "Choose a date and time",
+      "help": "Sessions run Monday to Friday, 9:00 AM–6:00 PM Beirut time, one hour each. Times already booked are marked.",
+      "monthNav": "Month navigation",
+      "prevMonth": "Previous month",
+      "nextMonth": "Next month",
+      "weekdays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "weekdaysFull": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "loading": "Checking availability…",
+      "loadError": "We couldn’t load the available times. Please try again.",
+      "retry": "Try again",
+      "dayFree": "{n} free",
+      "dayFull": "Fully booked",
+      "dayUnavailable": "Unavailable",
+      "pickDay": "Select a date to see the available times.",
+      "slotsFor": "Times on {date}",
+      "booked": "Booked",
+      "slotRange": "{from} – {to}",
+      "tzNote": "All times are Beirut time.",
+      "noSlots": "No times are available on this day.",
+      "selected": "Selected: {date}, {time}"
+    },
+    "details": {
+      "name": "Full name",
+      "namePlaceholder": "Your full name",
+      "company": "Company / business",
+      "companyPlaceholder": "Business or project name",
+      "email": "Email address",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone number",
+      "phoneOptional": "(optional)",
+      "phonePlaceholder": "+961 …"
+    },
+    "review": {
+      "label": "YOUR REQUEST AT A GLANCE",
+      "edit": "Edit preferences"
+    },
+    "consent": "I agree that STEPNUR may use these details to book and confirm my session and contact me about it.",
+    "privacyLink": "Privacy notice",
+    "honeypot": "Website",
+    "back": "Back",
+    "required": "* Required fields",
+    "continue": "Continue",
+    "saving": "Booking your session…",
+    "submit": "Book my session",
+    "noteSubmit": "Submitting books the time you chose and sends a confirmation email.",
+    "noteDefault": "A focused first conversation. No obligation to proceed.",
+    "errors": {
+      "stageFocus": "Choose your business stage and an area of focus.",
+      "pickSlot": "Please choose an available date and time.",
+      "generic": "Something went wrong. Please try again.",
+      "invalid": "Please complete all required fields with valid information.",
+      "too_large": "Your message is too long.",
+      "forbidden": "Please submit this form from the STEPNUR website.",
+      "slot_taken": "That time was just booked by someone else. Please choose another time.",
+      "bad_slot": "Choose a weekday between 9:00 AM and 6:00 PM, starting tomorrow and within the next 90 days.",
+      "rate_limited": "Too many attempts. Please wait a few minutes and try again.",
+      "unavailable": "We couldn’t book your session right now. Your details are still here; please try again.",
+      "network": "We couldn’t reach the server. Check your connection and try again."
+    },
+    "success": {
+      "labelConfirmed": "YOUR NEXT CHAPTER STARTS HERE",
+      "titleConfirmed": "Your session\n*is booked.*",
+      "textConfirmed": "Thank you, {name}. Your diagnostic session is confirmed and added to our calendar.",
+      "emailSent": "A confirmation email is on its way to {email}.",
+      "emailFailed": "We couldn’t send the confirmation email, but your session is booked. Please save the details below.",
+      "titlePending": "Your request\n*is in.*",
+      "textPending": "Thank you, {name}. Your request has been saved and we will confirm the time with you by email.",
+      "summary": {
+        "reference": "REFERENCE",
+        "date": "DATE",
+        "time": "TIME · BEIRUT",
+        "status": "STATUS"
+      },
+      "statusConfirmed": "Confirmed",
+      "statusPending": "Pending confirmation",
+      "calendar": "Add to my calendar",
+      "explore": "Explore the guides while you wait"
+    },
+    "ics": {
+      "summary": "STEPNUR diagnostic session",
+      "description": "One-hour introductory conversation with STEPNUR. Reference: {ref}"
+    }
+  },
+  "privacy": {
+    "eyebrow": "YOUR INFORMATION",
+    "title": "Privacy *notice.*",
+    "lead": "This notice explains how this website uses your information when you book a session, browse the site, or switch language.",
+    "back": "Back to the diagnostic session",
+    "sections": [
+      {
+        "h": "Information you share",
+        "p": "The booking form collects your name, business name, email, optional phone number, business stage, area of focus, the challenge you describe, and the date and time you choose."
+      },
+      {
+        "h": "Why it is collected",
+        "p": "These details are used to book and confirm your diagnostic session, prepare for it, and contact you about it. Submitting the form does not add you to a marketing mailing list."
+      },
+      {
+        "h": "Calendar and email",
+        "p": "When you book, the session is added to STEPNUR’s Google Calendar so that the same time cannot be booked twice, and a confirmation email is sent to you from STEPNUR’s Gmail account. Your details are also stored in the website’s hosted database."
+      },
+      {
+        "h": "Visit statistics",
+        "p": "To understand how the website is used, we count page views and clicks. This does not use advertising trackers or tracking cookies. Visitors are counted with a short-lived, anonymous code that changes every day and cannot be traced back to you; your IP address is not stored. Automated traffic is excluded."
+      },
+      {
+        "h": "Security records",
+        "p": "To protect the website, we keep short records of blocked or suspicious requests, such as repeated form submissions or probing of unknown addresses. These records contain an anonymous code rather than your IP address."
+      },
+      {
+        "h": "Cookies and downloads",
+        "p": "The website sets a single functional cookie to remember your language choice. There are no advertising or marketing cookies. Resource worksheets are generated in your browser without requiring an email address."
+      },
+      {
+        "h": "Your choice",
+        "p": "You can choose not to submit the form. If you do, keep the reference shown on the confirmation page and use it when you contact STEPNUR about your information."
+      }
+    ]
+  },
+  "notFound": {
+    "eyebrow": "A SMALL DETOUR",
+    "title": "Let’s find your\n*next step.*",
+    "text": "This page isn’t available. Explore our solutions or head back home.",
+    "button": "Back to home"
+  },
+  "email": {
+    "client": {
+      "subjectConfirmed": "Your STEPNUR diagnostic session is booked",
+      "subjectPending": "We received your STEPNUR request",
+      "greeting": "Hello {name},",
+      "introConfirmed": "Thank you for booking a diagnostic session with STEPNUR. Your session is confirmed:",
+      "introPending": "Thank you for contacting STEPNUR. We received your request and will confirm the time with you shortly:",
+      "labels": {
+        "date": "Date",
+        "time": "Time",
+        "timezone": "Time zone",
+        "reference": "Reference"
+      },
+      "timezone": "Beirut (Asia/Beirut)",
+      "next": "We will use the session to understand your priorities and explore the right next step. If you need to change the time, reply to this email and quote your reference.",
+      "signoff": "Warm regards,\nThe STEPNUR team"
+    },
+    "owner": {
+      "subject": "New diagnostic booking — {name}, {company}",
+      "intro": "A new diagnostic session was {status}.",
+      "statusConfirmed": "booked and added to the calendar",
+      "statusPending": "requested (calendar not connected — please confirm manually)",
+      "labels": {
+        "reference": "Reference",
+        "name": "Name",
+        "company": "Company",
+        "email": "Email",
+        "phone": "Phone",
+        "stage": "Stage",
+        "focus": "Focus",
+        "when": "When (Beirut)",
+        "message": "Challenge",
+        "language": "Language"
+      },
+      "none": "—"
+    }
+  },
+  "calendar": {
+    "summary": "BOOKED — Diagnostic session: {name} ({company})",
+    "description": "Booked through the STEPNUR website.\nReference: {ref}\nName: {name}\nCompany: {company}\nEmail: {email}\nPhone: {phone}\nStage: {stage}\nFocus: {focus}\n\nChallenge:\n{message}"
+  },
+  "admin": {
+    "title": "Monitoring",
+    "subtitle": "Website status, visitor activity and security",
+    "login": {
+      "title": "Owner sign-in",
+      "text": "Enter the monitoring password to continue.",
+      "password": "Password",
+      "submit": "Sign in",
+      "notConfigured": "Monitoring is disabled until an administrator password is configured on the server.",
+      "invalid": "Incorrect password.",
+      "locked": "Too many attempts. Try again later.",
+      "error": "Sign-in failed. Please try again."
+    },
+    "signOut": "Sign out",
+    "backToSite": "Back to the website",
+    "refresh": "Refresh",
+    "generated": "Updated {time} (Beirut)",
+    "status": {
+      "heading": "Website status",
+      "overall": {
+        "ok": "All systems operational",
+        "degraded": "Some services need attention",
+        "down": "A critical service is failing"
+      },
+      "checks": {
+        "app": "Website application",
+        "database": "Database",
+        "calendar": "Google Calendar",
+        "email": "Email (Gmail)",
+        "config": "Configuration"
+      },
+      "state": {
+        "ok": "Operational",
+        "fail": "Failing",
+        "skipped": "Not configured"
+      },
+      "latency": "{ms} ms",
+      "uptime24": "24 h",
+      "uptime7": "7 days",
+      "uptime30": "30 days",
+      "uptime": "Uptime",
+      "noData": "No data yet",
+      "note": "Uptime is measured by checks that run and are saved each time this page loads, so the history builds up as the page is used. A website that is completely down cannot report itself, so also use an external uptime monitor."
+    },
+    "traffic": {
+      "heading": "Real visitor activity",
+      "definition": "Counts only real people: browsers that ran the page, excluding known bots, crawlers and automated tools. Visitors are anonymous and counted per day.",
+      "periods": {
+        "today": "Today",
+        "week": "This week",
+        "month": "This month"
+      },
+      "metrics": {
+        "visitors": "Visitors",
+        "pageviews": "Page views",
+        "clicks": "Clicks",
+        "bookings": "Bookings"
+      },
+      "daily": "Daily — last 30 days",
+      "weekly": "Weekly — last 12 weeks",
+      "monthly": "Monthly — last 12 months",
+      "weekOf": "Week of {date}",
+      "table": {
+        "period": "Period",
+        "visitors": "Visitors",
+        "pageviews": "Page views",
+        "clicks": "Clicks"
+      },
+      "topPages": "Top pages (30 days)",
+      "topClicks": "Top clicks (30 days)",
+      "sources": "Traffic sources (30 days)",
+      "languages": "Languages (30 days)",
+      "devices": "Devices (30 days)",
+      "direct": "Direct / none",
+      "botsFiltered": "Automated requests filtered out (30 days)",
+      "empty": "No activity recorded yet."
+    },
+    "bookings": {
+      "heading": "Bookings",
+      "upcoming": "Upcoming sessions",
+      "none": "No upcoming sessions.",
+      "emailProblems": "Bookings with email problems",
+      "noProblems": "No problems."
+    },
+    "security": {
+      "heading": "Security",
+      "posture": "Security posture",
+      "pass": "OK",
+      "warn": "Attention",
+      "fail": "Action needed",
+      "checks": {
+        "https": {
+          "name": "Secure connection (HTTPS)",
+          "ok": "This page was served over HTTPS.",
+          "bad": "This page was not served over HTTPS. Enable HTTPS on the host before launch."
+        },
+        "headers": {
+          "name": "Security headers",
+          "ok": "Content-Security-Policy, frame, content-type, referrer and permissions headers are applied to every response.",
+          "bad": "Security headers are missing."
+        },
+        "cookieDomain": {
+          "name": "Cookie domain",
+          "ok": "Cookies are bound to {domain}.",
+          "bad": "COOKIE_DOMAIN is not set. Cookies are host-only until you set it to the final domain."
+        },
+        "adminPassword": {
+          "name": "Monitoring password",
+          "ok": "A strong password is configured.",
+          "bad": "The monitoring password is shorter than 12 characters."
+        },
+        "sessionSecret": {
+          "name": "Session secret",
+          "ok": "A signing secret is configured.",
+          "bad": "SESSION_SECRET is missing or shorter than 32 characters."
+        },
+        "rateLimit": {
+          "name": "Rate limiting",
+          "ok": "Booking, availability, tracking and sign-in requests are rate-limited.",
+          "bad": "Rate limiting is off."
+        },
+        "honeypot": {
+          "name": "Bot trap on the booking form",
+          "ok": "A hidden field catches automated submissions.",
+          "bad": "Bot trap is off."
+        },
+        "calendar": {
+          "name": "Calendar and email access",
+          "ok": "Google access is configured with the required permissions.",
+          "bad": "Google Calendar and Gmail are not fully configured."
+        }
+      },
+      "events": "Security events",
+      "eventsRange": {
+        "d1": "24 hours",
+        "d7": "7 days",
+        "d30": "30 days"
+      },
+      "severity": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low",
+        "info": "Info"
+      },
+      "types": {
+        "rate_limited": "Rate limit reached",
+        "honeypot": "Bot trap triggered",
+        "origin_mismatch": "Cross-site form submission blocked",
+        "validation_failed": "Invalid form data",
+        "suspicious_path": "Probing of sensitive addresses",
+        "admin_login_failed": "Failed monitoring sign-in",
+        "admin_login_ok": "Monitoring sign-in",
+        "slot_conflict": "Double-booking prevented",
+        "bot_traffic": "Automated traffic blocked",
+        "oversized": "Oversized request blocked"
+      },
+      "recent": "Recent events",
+      "noEvents": "No security events recorded.",
+      "when": "When (Beirut)",
+      "type": "Event",
+      "severityLabel": "Severity",
+      "detail": "Detail",
+      "reports": "Reports",
+      "dependencyReport": "Dependency vulnerability scan",
+      "reportDate": "Last scan: {date}",
+      "reportNone": "No scan has been run. Run “pnpm security:report” and redeploy to include one.",
+      "reportClean": "No known vulnerabilities found in {n} packages.",
+      "reportFound": "{n} known vulnerabilities found.",
+      "reportError": "The last scan could not complete: {error}",
+      "vulnLevels": {
+        "critical": "Critical",
+        "high": "High",
+        "moderate": "Moderate",
+        "low": "Low"
+      },
+      "advisories": "Affected packages",
+      "howToRefresh": "Re-run the scan after each dependency update."
+    }
+  },
+  "content": {
+    "categories": {
+      "all": "All resources",
+      "assessment": "Assessment",
+      "planning": "Business planning",
+      "systems": "Systems & processes",
+      "project": "Project management"
+    },
+    "businessChallenges": [
+      {
+        "title": "Starting without a clear roadmap",
+        "description": "You have an idea, but need to test its feasibility, define the business model, and turn it into a practical launch plan."
+      },
+      {
+        "title": "Everything comes back to you",
+        "description": "Approvals, follow-ups, and daily decisions depend on you, leaving little time to lead or develop the business."
+      },
+      {
+        "title": "Hard work. Unclear accountability.",
+        "description": "Overlapping roles, unclear authority, and missed handovers create confusion about who is responsible for the result."
+      },
+      {
+        "title": "The same problems keep returning",
+        "description": "Informal processes, inconsistent procedures, and constant firefighting cost time, increase rework, and make reliable performance difficult."
+      },
+      {
+        "title": "A lot of activity. Too little visibility.",
+        "description": "Without clear priorities, useful reporting, and project follow-up, it becomes difficult to control costs, measure progress, or turn plans into results."
+      },
+      {
+        "title": "Growth puts your foundations to the test",
+        "description": "More customers, new services, or expansion place pressure on teams and systems that were never designed for the next stage."
+      }
+    ],
+    "stages": [
+      {
+        "id": "launch",
+        "number": "01",
+        "title": "Start with a strong foundation.",
+        "name": "Launching a business",
+        "text": "Turn your idea into an organized, actionable business with a clear direction and the right foundations.",
+        "items": [
+          "Business model & feasibility",
+          "Launch roadmap",
+          "Essential systems & structure"
+        ]
+      },
+      {
+        "id": "stabilize",
+        "number": "02",
+        "title": "Bring your business back into balance.",
+        "name": "Stabilizing a business",
+        "text": "Find the root causes behind recurring problems, restore control, and give your team a better way to work.",
+        "items": [
+          "Business health assessment",
+          "Process & responsibility clarity",
+          "Recovery & improvement plans"
+        ]
+      },
+      {
+        "id": "develop",
+        "number": "03",
+        "title": "Grow with clarity and control.",
+        "name": "Developing or expanding",
+        "text": "Build the management capacity, systems, and implementation plans your next stage of growth needs.",
+        "items": [
+          "Growth & expansion planning",
+          "Organizational development",
+          "Performance & delivery systems"
+        ]
+      }
+    ],
+    "solutions": [
+      {
+        "id": "management-consulting",
+        "number": "01",
+        "title": "Management consulting",
+        "short": "A clear direction for your business.",
+        "text": "Make better decisions with a structured understanding of your business, its challenges, and its opportunities.",
+        "includes": [
+          "Business assessments & organizational diagnosis",
+          "Strategy, business models & feasibility studies",
+          "Business planning & growth roadmaps",
+          "Governance, responsibilities & decision frameworks"
+        ],
+        "result": "Clear priorities, informed decisions, and an actionable direction."
+      },
+      {
+        "id": "project-management",
+        "number": "02",
+        "title": "Project management",
+        "short": "Turn a good plan into coordinated progress.",
+        "text": "Bring structure to your initiatives, align the people involved, and manage delivery from definition to handover.",
+        "includes": [
+          "Project definition, scope & implementation plans",
+          "Schedules, budgets & resource coordination",
+          "Risk, issue & change management",
+          "Progress reporting, governance & project handover"
+        ],
+        "result": "A managed delivery process with visibility, accountability, and control."
+      },
+      {
+        "id": "business-systems",
+        "number": "03",
+        "title": "Business systems & implementation",
+        "short": "Make better ways of working part of every day.",
+        "text": "Build the administrative and operating foundations that connect your people, processes, and performance.",
+        "includes": [
+          "Organizational structures & role descriptions",
+          "SOPs, policies & administrative workflows",
+          "Performance measures & management dashboards",
+          "Implementation support, adoption & handover"
+        ],
+        "result": "Practical systems your team can use, own, and improve."
+      }
+    ],
+    "methodology": [
+      {
+        "name": "Discover",
+        "line": "Understand your reality.",
+        "text": "We listen to your goals, understand your business context, and agree on the challenge worth solving.",
+        "activities": [
+          "Stakeholder conversations",
+          "Initial information gathering",
+          "Scope and success alignment"
+        ],
+        "output": "A shared understanding of the challenge, priorities, and engagement scope."
+      },
+      {
+        "name": "Diagnose",
+        "line": "Find what is really happening.",
+        "text": "We examine how your organization works, trace recurring issues to their causes, and identify dependencies and risks.",
+        "activities": [
+          "Process and document review",
+          "Root-cause and gap analysis",
+          "Priority and dependency mapping"
+        ],
+        "output": "A diagnostic report with evidence, root causes, and prioritized opportunities."
+      },
+      {
+        "name": "Design",
+        "line": "Define a better way forward.",
+        "text": "We design the target structure, workflows, governance, and roadmap around your actual business needs.",
+        "activities": [
+          "Target operating model",
+          "Solution options and tradeoffs",
+          "Implementation roadmap"
+        ],
+        "output": "An agreed solution blueprint with responsibilities, milestones, and measures."
+      },
+      {
+        "name": "Develop",
+        "line": "Build the tools to make it work.",
+        "text": "We turn the design into practical management tools your people can use in their daily work.",
+        "activities": [
+          "SOPs, policies, and templates",
+          "Role and authority definitions",
+          "Management tools and dashboards"
+        ],
+        "output": "Ready-to-use systems, documents, and tools tailored to the organization."
+      },
+      {
+        "name": "Deploy",
+        "line": "Put the plan into practice.",
+        "text": "We support rollout, coordinate implementation, and help your people adopt the new ways of working.",
+        "activities": [
+          "Pilot and phased rollout",
+          "Team enablement and handover",
+          "Issue and change management"
+        ],
+        "output": "Implemented improvements with clear ownership and a supported transition."
+      },
+      {
+        "name": "Determine",
+        "line": "Measure what has changed.",
+        "text": "We assess results against the agreed objectives and check whether the changes are working in practice.",
+        "activities": [
+          "KPI and milestone review",
+          "Adoption and effectiveness checks",
+          "Corrective action planning"
+        ],
+        "output": "A performance review showing progress, remaining gaps, and next actions."
+      },
+      {
+        "name": "Develop Further",
+        "line": "Keep progress moving.",
+        "text": "We use what the business has learned to refine its systems and prepare for the next set of priorities.",
+        "activities": [
+          "Continuous improvement review",
+          "System and process refinement",
+          "Next-phase prioritization"
+        ],
+        "output": "A practical improvement backlog and a roadmap for the next stage."
+      }
+    ],
+    "guides": [
+      {
+        "slug": "business-health-check",
+        "category": "assessment",
+        "title": "Is your business ready for its next chapter?",
+        "description": "A practical health check across direction, people, processes, and performance.",
+        "minutes": 6,
+        "color": "olive",
+        "sections": [
+          {
+            "title": "Begin with evidence, then priorities.",
+            "text": "A useful business health check connects the symptoms you see to the way work is managed. Gather a small set of current documents and speak with the people doing the work before deciding what needs to change."
+          },
+          {
+            "title": "Review four connected areas.",
+            "text": "Look across the business rather than isolating one department. Score each area from 1 (unclear or inconsistent) to 5 (clear, used, and regularly reviewed).",
+            "points": [
+              "Direction: Are the business priorities clear, realistic, and understood?",
+              "People: Does every important outcome have an accountable owner?",
+              "Processes: Can the team explain how essential work moves from start to finish?",
+              "Performance: Are decisions supported by timely, useful information?"
+            ]
+          },
+          {
+            "title": "Separate symptoms from root causes.",
+            "text": "A missed deadline may involve unclear scope, late approvals, overloaded staff, or a dependency that was never planned. Check the sequence of events and test your explanation with the people involved."
+          },
+          {
+            "title": "Choose a small first set of actions.",
+            "text": "Prioritize issues by business impact, urgency, effort, and dependencies. Give each action an owner, a due date, and a visible measure of success. Review progress before expanding the improvement plan."
+          }
+        ],
+        "checklist": [
+          "Collect current objectives, organization chart, process documents, and reports.",
+          "Interview leaders and frontline team members.",
+          "Score direction, people, processes, and performance.",
+          "Record examples and evidence behind each finding.",
+          "Identify the three most important root causes.",
+          "Agree owners, deadlines, and success measures for first actions."
+        ]
+      },
+      {
+        "slug": "launch-foundations",
+        "category": "planning",
+        "title": "The foundations to put in place before you launch.",
+        "description": "Move from an idea to a launch plan with fewer gaps and clearer priorities.",
+        "minutes": 7,
+        "color": "sand",
+        "sections": [
+          {
+            "title": "Define the business before building it.",
+            "text": "Write down who your customer is, which problem you solve, what you offer, and why a customer would choose it. Treat assumptions as questions to validate through interviews, pilots, or other direct evidence."
+          },
+          {
+            "title": "Test feasibility across the whole model.",
+            "text": "Consider market demand, delivery capacity, required skills, technology, funding, and operating costs together. Use realistic scenarios and distinguish estimates from confirmed quotes or commitments.",
+            "points": [
+              "Market: Who needs the offer and how will you reach them?",
+              "Operations: How will you deliver consistently?",
+              "Finance: What cash is required before and after launch?",
+              "Readiness: Which approvals, people, systems, and suppliers must be in place?"
+            ]
+          },
+          {
+            "title": "Build a launch readiness checklist.",
+            "text": "Group tasks by workstream and give each one an owner, target date, and acceptance criterion. Identify the tasks that depend on earlier decisions so the plan reflects the actual sequence of work."
+          },
+          {
+            "title": "Set a launch decision point.",
+            "text": "Agree the minimum evidence and capabilities needed to proceed. Review unresolved risks before committing to a launch date, then define how the first operating period will be monitored."
+          }
+        ],
+        "checklist": [
+          "Define the target customer, problem, and offer.",
+          "Record and validate the key business assumptions.",
+          "Prepare startup, operating cost, and cash estimates.",
+          "Map delivery steps, roles, suppliers, and resources.",
+          "Confirm applicable requirements with qualified local advisers.",
+          "Create a launch roadmap with owners and dependencies.",
+          "Agree the readiness criteria and first review date."
+        ]
+      },
+      {
+        "slug": "sops-that-work",
+        "category": "systems",
+        "title": "Write SOPs your team will actually use.",
+        "description": "A simple way to turn recurring work into a clear, repeatable process.",
+        "minutes": 5,
+        "color": "clay",
+        "sections": [
+          {
+            "title": "Choose a process that matters.",
+            "text": "Start with recurring work where mistakes, delays, or inconsistent handovers have a visible cost. Set the boundary: what starts the process, and what finished result should it produce?"
+          },
+          {
+            "title": "Document the real sequence.",
+            "text": "Observe the work with the person who performs it. Record actions, decisions, approvals, required information, and handoffs. Use plain verbs and place the steps in the order they actually occur."
+          },
+          {
+            "title": "Make ownership and exceptions visible.",
+            "text": "Every SOP needs an owner, a version date, a clear scope, and an escalation path. Show what to do when information is incomplete or a standard step cannot be followed.",
+            "points": [
+              "Purpose and scope",
+              "Inputs, outputs, and responsible roles",
+              "Numbered steps with decision points",
+              "Records, controls, and escalation",
+              "Review owner and version history"
+            ]
+          },
+          {
+            "title": "Test it before rollout.",
+            "text": "Ask someone familiar with the role to follow the draft without extra explanation. Fix ambiguous steps, check the result, and agree when the SOP will be reviewed as the business changes."
+          }
+        ],
+        "checklist": [
+          "Choose a high-impact recurring process.",
+          "Define its trigger, inputs, and expected output.",
+          "Walk through the work with the people who do it.",
+          "Write steps, decisions, approvals, and exceptions.",
+          "Assign an owner and a review date.",
+          "Pilot the SOP and refine it from feedback."
+        ]
+      },
+      {
+        "slug": "project-brief",
+        "category": "project",
+        "title": "Start every project with a better brief.",
+        "description": "Align the objective, scope, owners, and success measures before work begins.",
+        "minutes": 5,
+        "color": "blue",
+        "sections": [
+          {
+            "title": "Explain the reason for the project.",
+            "text": "State the business problem or opportunity and the outcome you want to achieve. An output is what the project delivers; an outcome is the change that delivery should enable. Describe both."
+          },
+          {
+            "title": "Set useful boundaries.",
+            "text": "Record what is included, what is excluded, and the assumptions behind the plan. Identify the sponsor, project lead, decision makers, and people whose contribution is required."
+          },
+          {
+            "title": "Make the delivery logic visible.",
+            "text": "List the key deliverables, acceptance criteria, milestones, resource needs, dependencies, and major risks. Use a change process so new requests can be assessed before they alter the plan."
+          },
+          {
+            "title": "Agree how decisions will be made.",
+            "text": "Specify who can approve scope, budget, and schedule changes, when progress is reviewed, and how issues are escalated. A short, agreed brief is more useful than a detailed document nobody owns."
+          }
+        ],
+        "checklist": [
+          "Describe the business need and intended outcome.",
+          "Define the deliverables and acceptance criteria.",
+          "State scope boundaries and planning assumptions.",
+          "Name the sponsor, project lead, and decision makers.",
+          "Identify milestones, dependencies, resources, and risks.",
+          "Agree reporting and change approval arrangements."
+        ]
+      },
+      {
+        "slug": "roles-and-accountability",
+        "category": "systems",
+        "title": "From overlapping roles to clear accountability.",
+        "description": "Clarify who does the work, who decides, and who owns the result.",
+        "minutes": 6,
+        "color": "olive",
+        "sections": [
+          {
+            "title": "Start with outcomes, not job titles.",
+            "text": "List the recurring decisions and results the business depends on. For each one, identify who currently performs the work, who approves it, and where handoffs become unclear."
+          },
+          {
+            "title": "Map responsibilities together.",
+            "text": "Build a simple responsibility matrix with the people involved. Distinguish doing the work, owning the final result, providing input, and receiving updates. Avoid assigning multiple final decision makers to the same decision."
+          },
+          {
+            "title": "Connect authority to responsibility.",
+            "text": "Accountability works when the role has the authority, information, skills, and time needed to deliver. Define approval limits and an escalation route when a decision is outside those limits."
+          },
+          {
+            "title": "Review the matrix in practice.",
+            "text": "Test the agreed roles against a recent example and a likely exception. Update job descriptions and workflows together, then review the arrangement after a short operating period."
+          }
+        ],
+        "checklist": [
+          "List critical outcomes, decisions, and handoffs.",
+          "Identify current overlaps and gaps.",
+          "Assign work owners and final decision authority.",
+          "Define consultation and communication needs.",
+          "Check authority, capacity, and escalation routes.",
+          "Test the arrangement and update role documents."
+        ]
+      },
+      {
+        "slug": "growth-readiness",
+        "category": "planning",
+        "title": "Can your systems support your next stage of growth?",
+        "description": "Assess the capacity behind expansion before adding more complexity.",
+        "minutes": 7,
+        "color": "sand",
+        "sections": [
+          {
+            "title": "Define what growth will change.",
+            "text": "An additional location, service line, or customer segment changes the demands on the business. Translate the growth idea into expected changes in volume, complexity, people, delivery, and working capital."
+          },
+          {
+            "title": "Find the capacity constraints.",
+            "text": "Trace how additional work would move through the organization. Identify the bottlenecks and key-person dependencies, and determine where current processes rely on informal decisions."
+          },
+          {
+            "title": "Design the operating response.",
+            "text": "Connect the growth plan to recruitment, role design, systems, supplier capacity, project delivery, and management reporting. Build scenarios so the business understands the resources required at different levels of demand."
+          },
+          {
+            "title": "Use phased decision points.",
+            "text": "Agree what must be proven before moving to the next phase. Review demand, delivery quality, team capacity, and cash together. Revise the expansion plan when the evidence changes."
+          }
+        ],
+        "checklist": [
+          "Define the growth scenario and assumptions.",
+          "Estimate changes in volume, complexity, and cash needs.",
+          "Map bottlenecks and key-person dependencies.",
+          "Identify required roles, systems, and delivery capacity.",
+          "Build a phased implementation plan.",
+          "Agree go/no-go criteria and regular review points."
+        ]
+      }
+    ]
+  }
+}
